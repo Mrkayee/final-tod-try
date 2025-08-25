@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-family: 'Orbitron', monospace;
+    background: linear-gradient(135deg, #000000 0%, #0a0a0a 100%);
+  }
+}
+
+@layer components {
+  .cyber-border {
+    @apply border border-kalki-red relative;
+  }
+  
+  .cyber-border::before {
+    content: '';
+    @apply absolute -inset-1 bg-gradient-to-r from-kalki-red to-transparent opacity-20 blur-sm;
+  }
+  
+  .sacred-geometry {
+    background-image: 
+      radial-gradient(circle at 25% 25%, #FF0000 1px, transparent 1px),
+      radial-gradient(circle at 75% 75%, #FF0000 1px, transparent 1px);
+    background-size: 50px 50px;
+    background-position: 0 0, 25px 25px;
+  }
+  
+  .kalki-glow {
+    @apply shadow-lg;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.3);
+  }
+  
+  .text-gradient {
+    @apply bg-gradient-to-r from-kalki-red to-kalki-silver bg-clip-text text-transparent;
+  }
+}
+
+.cyber-grid {
+  background-image: 
+    linear-gradient(rgba(255, 0, 0, 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 0, 0, 0.1) 1px, transparent 1px);
+  background-size: 50px 50px;
+}
